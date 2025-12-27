@@ -1,6 +1,5 @@
 # GitBook Theme
 
-Live Demo : https://taedonn.github.io/gitbook-theme/
 
 [![Node Version](https://img.shields.io/badge/featured%20on-Node%20%4020.10.0-%2368a063)](#) [![NPM Version](https://img.shields.io/badge/featured%20on-NPM%20%4010.2.3-%23cc3534)](#) [![Gitbook Version](https://img.shields.io/badge/featured%20on-gitbook--cli%20%402.1.2-%23333333)](#)
 
@@ -8,7 +7,6 @@ Live Demo : https://taedonn.github.io/gitbook-theme/
 
 ### About This Template
 
-[GitHub 레포지토리 바로가기](https://github.com/taedonn/gitbook-theme)
 
 이 템플릿은 Gitbook의 대표적인 블로그 템플릿 중 하나인 GitBook Theme입니다.
 
