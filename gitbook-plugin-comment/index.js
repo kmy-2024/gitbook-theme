@@ -1,4 +1,4 @@
-const repository = 'taedonn/gitbook-theme';
+const repository = '2024-kmy/gitbook-theme';
 
 module.exports = {
     hooks: {
